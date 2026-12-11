@@ -316,38 +316,32 @@ footer {
     margin-bottom: 25px;
   }
 
-  .publication-year.year-2023,
-.publication-year.year-2021,
-.publication-year.year-2019,
-.publication-year.year-2017 {
-  background: #f2f3f5;
 }
 
-.publication-items {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+.publication-items li.year-2025,
+.publication-items li.year-2023,
+.publication-items li.year-2021,
+.publication-items li.year-2019,
+.publication-items li.year-2017 {
+  background-color: #f2f3f5;
 }
 
-.publication-items li {
-  position: relative;
-  margin: 0;
-  padding: 5px 0 5px 36px;
-  line-height: 1.65;
-  overflow-wrap: anywhere;
+/* A subtle separator between papers from the same year; no external spacing. */
+.publication-items li + li {
+  border-top: 1px solid rgba(23, 69, 107, 0.06);
 }
 
 .publication-items li::before {
   content: "[" attr(value) "]";
   position: absolute;
-  left: 0;
-  top: 5px;
+  left: 16px;
+  top: 12px;
   color: #17456b;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
-.publication-year a,
+.publication-items a,
 .publication-note a {
   color: #315f8a;
   font-weight: 600;
@@ -355,7 +349,7 @@ footer {
   white-space: nowrap;
 }
 
-.publication-year a:hover,
+.publication-items a:hover,
 .publication-note a:hover {
   text-decoration: underline;
 }
@@ -367,14 +361,16 @@ footer {
 }
 
 @media (max-width: 700px) {
-  .publication-year {
-    padding: 12px;
+  .publication-items li {
+    padding: 11px 12px 11px 40px;
   }
 
-  .publication-items li {
-    padding-left: 32px;
+  .publication-items li::before {
+    left: 12px;
+    top: 11px;
   }
 }
+
 
 
   .content h1 {
