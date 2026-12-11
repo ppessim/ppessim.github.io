@@ -316,6 +316,67 @@ footer {
     margin-bottom: 25px;
   }
 
+  .publication-year.year-2023,
+.publication-year.year-2021,
+.publication-year.year-2019,
+.publication-year.year-2017 {
+  background: #f2f3f5;
+}
+
+.publication-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.publication-items li {
+  position: relative;
+  margin: 0;
+  padding: 5px 0 5px 36px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.publication-items li::before {
+  content: "[" attr(value) "]";
+  position: absolute;
+  left: 0;
+  top: 5px;
+  color: #17456b;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.publication-year a,
+.publication-note a {
+  color: #315f8a;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.publication-year a:hover,
+.publication-note a:hover {
+  text-decoration: underline;
+}
+
+.publication-note {
+  margin-top: 24px;
+  padding-top: 14px;
+  border-top: 1px solid #d5e5f1;
+}
+
+@media (max-width: 700px) {
+  .publication-year {
+    padding: 12px;
+  }
+
+  .publication-items li {
+    padding-left: 32px;
+  }
+}
+
+
   .content h1 {
     font-size: 27px;
   }
