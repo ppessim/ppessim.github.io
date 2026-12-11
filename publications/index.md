@@ -1,4 +1,4 @@
-Publications
+# Publications
 The following list includes peer-reviewed journal articles and conference papers. Select <strong>DOI</strong> to access the publisher's record or <strong>Preprint PDF</strong> to access an author manuscript hosted on this website, when available.
 </div>Journal Articles
 <div class="publication-list">
