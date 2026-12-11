@@ -24,6 +24,7 @@ The following list includes peer-reviewed journal articles and conference papers
 <li value="19" class="year-2020">M. L. C. Peixoto, <strong>P. S. P. Pessim</strong>, M. J. Lacerda, and R. M. Palhares, “Stability and stabilization for LPV systems based on Lyapunov functions with non-monotonic terms,” <em>Journal of the Franklin Institute</em>, vol. 357, no. 11, 2020, pp. 6595–6614. <a href="https://doi.org/10.1016/j.jfranklin.2020.04.019" target="_blank" rel="noopener">DOI</a> · <a href="{{ '/assets/papers/journal-2020-01.pdf' | relative_url }}">Preprint PDF</a>.</li>
 <li value="20" class="year-2019"><strong>P. S. P. Pessim</strong>, V. J. S. Leite, and M. J. Lacerda, “Robust performance for uncertain systems via Lyapunov functions with higher order terms,” <em>Journal of the Franklin Institute</em>, vol. 356, no. 5, 2019, pp. 3072–3089. <a href="https://doi.org/10.1016/j.jfranklin.2019.02.004" target="_blank" rel="noopener">DOI</a> · <a href="{{ '/assets/papers/journal-2019-01.pdf' | relative_url }}">Preprint PDF</a>.</li>
 </ol>
+  
 ## International Conference Papers
 <div class="publication-list">
 <ol class="publication-items" start="1">
@@ -32,6 +33,7 @@ The following list includes peer-reviewed journal articles and conference papers
 <li value="3" class="year-2021">P. M. Oliveira, <strong>P. S. P. Pessim</strong>, J. M. Palma, and M. J. Lacerda, “Reference tracking control for cyber-physical systems under DoS attacks,” in <em>Proceedings of the IEEE CHILEAN Conference on Electrical, Electronics Engineering, Information and Communication Technologies (CHILECON)</em>, 2021, pp. 1–6. <a href="https://doi.org/10.1109/CHILECON54041.2021.9703078" target="_blank" rel="noopener">DOI</a> · <a href="{{ '/assets/papers/international-2021-01.pdf' | relative_url }}">Preprint PDF</a>.</li>
 <li value="4" class="year-2018"><strong>P. S. P. Pessim</strong>, M. J. Lacerda, and C. M. Agulhari, “Parameter-Dependent Lyapunov Functions for Robust Performance of Uncertain Systems,” in <em>Proceedings of the 9th IFAC Symposium on Robust Control Design (ROCOND)</em>, vol. 51, no. 25, 2018, pp. 293–298. <a href="https://doi.org/10.1016/j.ifacol.2018.11.121" target="_blank" rel="noopener">DOI</a> · <a href="{{ '/assets/papers/international-2018-01.pdf' | relative_url }}">Preprint PDF</a>.</li>
 </ol>
+  
 ## National Conference Papers
 <div class="publication-list">
 <ol class="publication-items" start="1">
