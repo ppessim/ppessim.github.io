@@ -1,6 +1,6 @@
 Publications
 The following list includes peer-reviewed journal articles and conference papers. Select <strong>DOI</strong> to access the publisher's record or <strong>Preprint PDF</strong> to access an author manuscript hosted on this website, when available.
-Journal Articles
+</div>Journal Articles
 <div class="publication-list">
 <ol class="publication-items" start="1">
 <li value="1" class="year-2026">E. C. Brenag, P. M. Oliveira, V. G. Santos, <strong>P. S. P. Pessim</strong>, and R. M. Palhares, “Blind in a Changing Neighborhood: Data-Driven Distributed Output-Feedback Consensus Protocol for Multi-Agent Systems under Switching Topology,” <em>IEEE Internet of Things Journal</em>, 2026. <a href="https://doi.org/10.1109/JIOT.2026.3730352" target="_blank" rel="noopener">DOI</a> · <a href="{{ '/assets/papers/journal-2026-01.pdf' | relative_url }}">Preprint PDF</a>.</li>
